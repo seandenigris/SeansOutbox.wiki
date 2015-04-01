@@ -3,3 +3,7 @@ There are so many hooks, which is great, but nothing is documented. For example,
  
 #### Morphic Text
 Possible Bridge pattern when text grows beyond the size feasible to have individual CharacterMorphs
+
+### Musings
+
+Packages: Categories and packages serve two different functions. Before packages were hacks. Now categories are.
