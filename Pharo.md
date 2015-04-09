@@ -6,4 +6,6 @@ Possible Bridge pattern when text grows beyond the size feasible to have individ
 
 ### Musings
 
-Packages: Categories and packages serve two different functions. Before packages were hacks. Now categories are.
+#### Packages: Categories and packages serve two different functions. Before packages were hacks. Now categories are.
+
+#### NewValueHolder - can help in the case where changes are generated from within the UI itself (maybe for Magritte field dependencies?), but it's not the same as e.g. reactive variables, which update no matter where the change came from
