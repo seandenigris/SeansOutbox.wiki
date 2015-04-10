@@ -17,4 +17,5 @@ Relevant-sounding Design Patterns have been [OO-ed](http://smalltalkhub.com/#!/~
 Problem: We have `aContainerDescription`, which describes `anObject`, and contains `descriptions` for each of the object's fields. We want to be able to:
 - display in Seaside
 - display in Morphic
+- be validated
 ?
