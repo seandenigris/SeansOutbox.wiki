@@ -13,4 +13,8 @@ Conditions: nice description in WD p. 17
 
 ### Redesign
 Relevant-sounding Design Patterns have been [OO-ed](http://smalltalkhub.com/#!/~SeanDeNigris/DesignPatterns). The next step is to formulate the problem.
-We have `aContainerDescription`, which describes `anObject`, and contains `descriptions` for each of the object's fields.
+
+Problem: We have `aContainerDescription`, which describes `anObject`, and contains `descriptions` for each of the object's fields. We want to be able to:
+- display in Seaside
+- display in Morphic
+?
