@@ -12,4 +12,5 @@ Accessors: "Being able to reify model access opens a lot of new possibilities, s
 Conditions: nice description in WD p. 17
 
 ### Redesign
-We have `aContainerDescription`, which describes `anObject`, and contains `descriptions` for each of the object's fields. 
+Relevant-sounding Design Patterns have been [OO-ed](http://smalltalkhub.com/#!/~SeanDeNigris/DesignPatterns). The next step is to formulate the problem.
+We have `aContainerDescription`, which describes `anObject`, and contains `descriptions` for each of the object's fields.
